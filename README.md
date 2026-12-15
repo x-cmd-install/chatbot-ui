@@ -32,22 +32,22 @@ Total: **44,119** lines of code across **297** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 33,288 · **Forks**: 9,311 · **Open issues**: 1,018 · **Contributors**: 116
+- **Stars**: 33,293 · **Forks**: 9,309 · **Open issues**: 1,019 · **Contributors**: 116
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 280 · **Open PRs**: 47 · **Closed issues**: 821 · **Open issues**: 197 · **Commits**: 209
+- **Releases**: 0 · **Merged PRs**: 280 · **Open PRs**: 46 · **Closed issues**: 822 · **Open issues**: 197 · **Commits**: 209
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-15 | 0 | 0 | 0 | 0 | 2 | 0 |
-| 90d | 2026-09-15 | 0 | 0 | 0 | 0 | 4 | 0 |
-| last180d | 2026-06-17 | 0 | 0 | 0 | 3 | 9 | 0 |
-| 360d | 2025-12-19 | 0 | 0 | 3 | 4 | 15 | 0 |
-| last720d | 2024-12-24 | 0 | 0 | 17 | 6 | 47 | 0 |
+| 30d | 2026-11-15 | 0 | 0 | 0 | 1 | 0 | 0 |
+| last60d | 2026-10-16 | 0 | 0 | 0 | 1 | 2 | 0 |
+| 90d | 2026-09-16 | 0 | 0 | 0 | 1 | 4 | 0 |
+| last180d | 2026-06-18 | 0 | 0 | 0 | 4 | 9 | 0 |
+| 360d | 2025-12-20 | 0 | 0 | 3 | 5 | 15 | 0 |
+| last720d | 2024-12-25 | 0 | 0 | 16 | 7 | 47 | 0 |
 
 ## Improve this data
 
@@ -58,4 +58,4 @@ Install metadata for chatbot-ui lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T16:33:15Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T21:46:47Z._
